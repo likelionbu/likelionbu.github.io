@@ -7,6 +7,22 @@
 <link rel="icon" href="bu-seal.png">
 <link rel="stylesheet" href="style.css">
 <style>
+  section[aria-labelledby="activities-title"] .grid > .card {
+  display: grid;
+  grid-template-columns: max-content max-content minmax(0, 1fr);
+  grid-template-rows: auto auto 1fr auto;
+  align-items: start;
+}
+
+section[aria-labelledby="activities-title"] .grid > .card > .card-label,
+section[aria-labelledby="activities-title"] .grid > .card > .card-title,
+section[aria-labelledby="activities-title"] .grid > .card > .card-text {
+  grid-column: 1 / -1;
+}
+
+section[aria-labelledby="activities-title"] .grid > .card > .card-text {
+  padding-bottom: 12px;
+}
   .activity-link {
     text-decoration: none;
   }
