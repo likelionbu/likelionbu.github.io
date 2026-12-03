@@ -353,3 +353,32 @@ a{color:inherit}
     font-size: 19px !important;
   }
 }
+
+
+/* FIX: KEEP EVERY TEAM MEMBER NAME ON ONE LINE */
+
+.team-grid .card-title {
+  display: block !important;
+  width: 100% !important;
+  height: 34px !important;
+  min-height: 34px !important;
+  max-height: 34px !important;
+
+  font-size: 16px !important;
+  line-height: 34px !important;
+  letter-spacing: -0.8px !important;
+
+  white-space: nowrap !important;
+  overflow: visible !important;
+  text-overflow: clip !important;
+
+  margin: 0 0 10px 0 !important;
+  padding: 0 !important;
+}
+
+/* Keep descriptions below names */
+.team-grid .card-text {
+  display: block !important;
+  margin-top: 0 !important;
+  position: relative !important;
+}
