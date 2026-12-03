@@ -429,3 +429,41 @@ a{color:inherit}
     grid-template-columns: 1fr !important;
   }
 }
+
+
+/* TEAM PAGE - RESTORE READABLE FONT SIZES */
+
+.team-grid .card {
+  padding: 22px !important;
+}
+
+.team-grid .avatar {
+  margin-bottom: 16px !important;
+}
+
+.team-grid .card-role {
+  font-size: 14px !important;
+  line-height: 1.4 !important;
+}
+
+.team-grid .card-title {
+  font-size: 19px !important;
+  line-height: 1.4 !important;
+  height: auto !important;
+  min-height: 27px !important;
+  white-space: nowrap !important;
+  overflow: visible !important;
+  margin-bottom: 8px !important;
+}
+
+.team-grid .card-text {
+  font-size: 16px !important;
+  line-height: 1.6 !important;
+  height: auto !important;
+  min-height: 55px !important;
+}
+
+.team-grid .card-link {
+  font-size: 14px !important;
+  padding: 7px 10px !important;
+}
