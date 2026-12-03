@@ -1,0 +1,23 @@
+/* contact.html 위치 지도 전용 스타일 (공통 style.css 와 분리) */
+.map{
+  width:100%;
+  height:420px;
+  border:var(--bd) solid var(--ink);
+  box-shadow:var(--sh);
+  background:var(--white);
+}
+@media(max-width:620px){
+  .map{height:300px}
+}
+
+/* 마커 팝업을 사이트 톤에 맞춤 */
+.map .maplibregl-popup-content{
+  font-family:'Pretendard',-apple-system,sans-serif;
+  border:2px solid var(--ink);
+  border-radius:0;
+  box-shadow:var(--sh-sm);
+  padding:10px 14px;
+  font-size:14px;
+  line-height:1.4;
+}
+.map .maplibregl-popup-content strong{display:block;font-weight:800}
