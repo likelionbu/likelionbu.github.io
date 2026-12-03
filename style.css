@@ -503,16 +503,6 @@ section[aria-labelledby="values-title"] .card.dark {
   line-height: 1.5;
 }
 
-/* Members have no role: keep an empty role line so their cards
-   are the same size and layout as the executive cards */
-.team-grid .card:not(:has(.card-role))::before {
-  content: "";
-  grid-row: 2;
-  display: block;
-  height: 21px;
-  margin: 0 0 8px;
-}
-
 /* Names */
 .team-grid .card-title {
   display: block;
