@@ -232,109 +232,91 @@ a{color:inherit}
 
 
 /* ==========================================
-   TEAM PAGE - FINAL UNIFIED DESIGN
+   TEAM PAGE - CLEAN FINAL LAYOUT
 ========================================== */
 
-/* Same grid layout for executives and members */
 .team-grid {
   display: grid !important;
-  grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
-  gap: 20px !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 24px !important;
   align-items: stretch !important;
 }
 
-/* All cards exactly the same size */
 .team-grid .card {
   box-sizing: border-box !important;
   width: 100% !important;
-  height: 390px !important;
-  min-height: 390px !important;
+  height: 370px !important;
+  min-height: 370px !important;
   display: flex !important;
   flex-direction: column !important;
-  padding: 22px !important;
+  padding: 24px !important;
   margin: 0 !important;
 }
 
-/* Avatar alignment */
 .team-grid .avatar {
-  width: 92px;
-  height: 92px;
   flex-shrink: 0;
-  margin: 0 0 16px 0 !important;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  margin-bottom: 16px !important;
 }
 
-/* Role labels - same space in every card */
+/* Equal space for all role labels */
 .team-grid .card-role {
   height: 48px !important;
   min-height: 48px !important;
   max-height: 48px !important;
-  margin: 0 0 8px 0 !important;
+  margin: 0 0 10px 0 !important;
   line-height: 24px !important;
-  display: block !important;
   overflow: hidden;
 }
 
-/* Empty role space for members */
 .team-grid .card-role-placeholder {
   visibility: hidden !important;
 }
 
-/* Names - always one line */
+/* Names: one line, no overlap */
 .team-grid .card-title {
-  height: 34px !important;
-  min-height: 34px !important;
-  max-height: 34px !important;
+  width: 100% !important;
+  height: 32px !important;
+  min-height: 32px !important;
+  max-height: 32px !important;
   margin: 0 0 10px 0 !important;
   padding: 0 !important;
-  font-size: clamp(15px, 1.35vw, 20px) !important;
-  line-height: 30px !important;
-  letter-spacing: -0.6px;
+  font-size: 15px !important;
+  line-height: 32px !important;
+  letter-spacing: -0.5px !important;
   white-space: nowrap !important;
-  overflow: hidden;
+  overflow: hidden !important;
+  text-overflow: clip !important;
 }
 
-/* Descriptions - same starting position and space */
+/* Descriptions */
 .team-grid .card-text {
-  height: 68px !important;
-  min-height: 68px !important;
-  max-height: 68px !important;
+  height: 65px !important;
+  min-height: 65px !important;
+  max-height: 65px !important;
   margin: 0 !important;
-  padding: 0 !important;
-  line-height: 27px !important;
-  overflow: hidden;
+  line-height: 25px !important;
+  overflow: hidden !important;
 }
 
-/* LinkedIn buttons - aligned at bottom */
+/* LinkedIn: always at bottom */
 .team-grid .card-link {
   margin: auto 0 0 0 !important;
   padding-top: 10px !important;
-  height: 42px;
-  min-height: 42px;
-  display: flex;
-  align-items: flex-end;
+  height: 42px !important;
+  min-height: 42px !important;
+  display: flex !important;
+  align-items: flex-end !important;
 }
 
 .team-grid .card-link .tag {
-  display: inline-block;
+  display: inline-block !important;
   margin: 0 !important;
 }
 
-/* Keep both section headings consistent */
-.team-grid + .group-label {
-  margin-top: 30px;
-}
-
 /* Tablet */
-@media (max-width: 1000px) {
+@media (max-width: 850px) {
   .team-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-  }
-
-  .team-grid .card-title {
-    font-size: 18px !important;
   }
 }
 
@@ -343,42 +325,4 @@ a{color:inherit}
   .team-grid {
     grid-template-columns: 1fr !important;
   }
-
-  .team-grid .card {
-    height: 360px !important;
-    min-height: 360px !important;
-  }
-
-  .team-grid .card-title {
-    font-size: 19px !important;
-  }
-}
-
-
-/* FIX: KEEP EVERY TEAM MEMBER NAME ON ONE LINE */
-
-.team-grid .card-title {
-  display: block !important;
-  width: 100% !important;
-  height: 34px !important;
-  min-height: 34px !important;
-  max-height: 34px !important;
-
-  font-size: 16px !important;
-  line-height: 34px !important;
-  letter-spacing: -0.8px !important;
-
-  white-space: nowrap !important;
-  overflow: visible !important;
-  text-overflow: clip !important;
-
-  margin: 0 0 10px 0 !important;
-  padding: 0 !important;
-}
-
-/* Keep descriptions below names */
-.team-grid .card-text {
-  display: block !important;
-  margin-top: 0 !important;
-  position: relative !important;
 }
