@@ -228,3 +228,89 @@ a{color:inherit}
   .nav-logo .logo-seal{height:26px}
   .nav-logo .logo-mark{height:13px;padding-left:9px}
 }
+
+
+/* ==========================================
+   TEAM PAGE - UNIFIED CARD LAYOUT
+========================================== */
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  align-items: stretch;
+}
+
+/* All cards have identical dimensions */
+.team-grid .card {
+  box-sizing: border-box;
+  width: 100%;
+  height: 320px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  padding: 22px;
+}
+
+/* Avatar */
+.team-grid .avatar {
+  flex-shrink: 0;
+  margin-bottom: 14px;
+}
+
+/* Role */
+.team-grid .card-role {
+  min-height: 40px;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: flex-start;
+}
+
+/* Empty role space for members */
+.team-grid .card-role-placeholder {
+  visibility: hidden;
+}
+
+/* Names */
+.team-grid .card-title {
+  min-height: 28px;
+  margin-top: 0;
+  margin-bottom: 8px;
+}
+
+/* Description */
+.team-grid .card-text {
+  min-height: 52px;
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+/* LinkedIn */
+.team-grid .card-link {
+  margin-top: auto !important;
+  margin-bottom: 0;
+  padding-top: 10px;
+}
+
+.team-grid .card-link .tag {
+  display: inline-block;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .team-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Mobile */
+@media (max-width: 550px) {
+  .team-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .team-grid .card {
+    height: 300px;
+  }
+}
+
