@@ -211,3 +211,446 @@
 
 </body>
 </html>
+
+
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Team | BU LIKELION US</title>
+<link rel="icon" href="bu-seal.png">
+<link rel="stylesheet" href="style.css">
+
+<style>
+/* ==========================================
+   TEAM PAGE - COMPLETE DESIGN
+========================================== */
+
+/* Three equal columns */
+.team-grid {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 24px !important;
+  align-items: stretch !important;
+}
+
+/* All cards exactly the same size */
+.team-grid .card {
+  box-sizing: border-box !important;
+  width: 100% !important;
+  height: 380px !important;
+  min-height: 380px !important;
+  padding: 24px !important;
+  margin: 0 !important;
+
+  display: flex !important;
+  flex-direction: column !important;
+  overflow: hidden !important;
+}
+
+/* Avatars */
+.team-grid .avatar {
+  width: 76px !important;
+  height: 76px !important;
+  min-height: 76px !important;
+  flex-shrink: 0 !important;
+  margin: 0 0 16px 0 !important;
+}
+
+/* Role labels */
+.team-grid .card-role {
+  height: 48px !important;
+  min-height: 48px !important;
+  max-height: 48px !important;
+  margin: 0 0 10px 0 !important;
+  padding: 0 !important;
+  line-height: 24px !important;
+  overflow: hidden !important;
+  display: block !important;
+}
+
+/* Empty role space for members */
+.team-grid .card-role-placeholder {
+  visibility: hidden !important;
+}
+
+/* Names - always one line */
+.team-grid .card-title {
+  display: block !important;
+  width: 100% !important;
+  height: 32px !important;
+  min-height: 32px !important;
+  max-height: 32px !important;
+
+  margin: 0 0 10px 0 !important;
+  padding: 0 !important;
+
+  font-size: 16px !important;
+  line-height: 32px !important;
+  letter-spacing: -0.6px !important;
+
+  white-space: nowrap !important;
+  overflow: hidden !important;
+  text-overflow: clip !important;
+}
+
+/* Descriptions */
+.team-grid .card-text {
+  height: 60px !important;
+  min-height: 60px !important;
+  max-height: 60px !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  font-size: 14.5px !important;
+  line-height: 25px !important;
+  overflow: hidden !important;
+}
+
+/* LinkedIn buttons - same bottom position */
+.team-grid .card-link {
+  margin: auto 0 0 0 !important;
+  padding: 0 !important;
+  height: 38px !important;
+  min-height: 38px !important;
+
+  display: flex !important;
+  align-items: flex-end !important;
+}
+
+.team-grid .card-link .tag {
+  display: inline-block !important;
+  margin: 0 !important;
+}
+
+/* Space between executive and member sections */
+.team-grid + .group-label {
+  margin-top: 34px !important;
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .team-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+
+  .team-grid .card-title {
+    font-size: 15px !important;
+  }
+}
+
+/* Mobile */
+@media (max-width: 550px) {
+  .team-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  .team-grid .card {
+    height: 350px !important;
+    min-height: 350px !important;
+  }
+
+  .team-grid .card-title {
+    font-size: 17px !important;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVIGATION -->
+<nav class="nav">
+  <div class="nav-inner">
+
+    <a class="nav-logo" href="index.html" aria-label="BU LIKELION US">
+      <img class="logo-seal" src="bu-seal.png" alt="Boston University">
+      <img class="logo-mark" src="logo-white.svg" alt="LIKELION US">
+    </a>
+
+    <button class="nav-toggle" aria-label="메뉴">MENU</button>
+
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="team.html" class="active">Team</a>
+      <a href="activities.html">Activities</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+    </div>
+
+  </div>
+</nav>
+
+
+<!-- TEAM SECTION -->
+<section class="section">
+  <div class="container">
+
+    <div class="section-label mono reveal">TEAM</div>
+
+    <h2 class="section-title reveal">Team</h2>
+
+    <p class="section-sub reveal">
+      챕터를 만들어 온 사람들
+    </p>
+
+
+    <!-- 6TH COHORT -->
+    <div class="cohort reveal">
+      <span class="cohort-title">6th COHORT</span>
+      <span class="cohort-year mono">2026 — 2027</span>
+    </div>
+
+
+    <!-- EXECUTIVE TEAM -->
+    <p class="group-label reveal">운영진</p>
+
+    <div class="team-grid">
+
+
+      <!-- PRESIDENT -->
+      <div class="card reveal">
+
+        <div class="avatar">CS</div>
+
+        <p class="card-role">PRESIDENT</p>
+
+        <h3 class="card-title">설예주 (Chloe Seol)</h3>
+
+        <p class="card-text">
+          Data Science, Minor in Economics · Class of 2028
+        </p>
+
+        <p class="card-link">
+          <a class="tag"
+             href="https://www.linkedin.com/in/yejus/"
+             target="_blank"
+             rel="noopener">LinkedIn</a>
+        </p>
+
+      </div>
+
+
+      <!-- VICE PRESIDENT - MARKETING -->
+      <div class="card reveal">
+
+        <div class="avatar">EJ</div>
+
+        <p class="card-role">
+          VICE PRESIDENT · HEAD OF MARKETING
+        </p>
+
+        <h3 class="card-title">전소영 (Evelyn Jeon)</h3>
+
+        <p class="card-text">
+          Computer Science, Minor in Business · Class of 2028
+        </p>
+
+        <p class="card-link">
+          <a class="tag"
+             href="https://www.linkedin.com/in/evelyn-jeon-b6894439a/"
+             target="_blank"
+             rel="noopener">LinkedIn</a>
+        </p>
+
+      </div>
+
+
+      <!-- VICE PRESIDENT - PRODUCT -->
+      <div class="card reveal">
+
+        <div class="avatar">DL</div>
+
+        <p class="card-role">
+          VICE PRESIDENT · HEAD OF PRODUCT MANAGEMENT
+        </p>
+
+        <h3 class="card-title">이동원 (Dongwon Lee)</h3>
+
+        <p class="card-text">
+          Business · Class of 2027
+        </p>
+
+        <p class="card-link">
+          <a class="tag"
+             href="https://www.linkedin.com/in/donlee0129/"
+             target="_blank"
+             rel="noopener">LinkedIn</a>
+        </p>
+
+      </div>
+
+
+      <!-- ADVISOR -->
+      <div class="card reveal">
+
+        <div class="avatar">SL</div>
+
+        <p class="card-role">
+          PROJECT &amp; TECHNOLOGICAL ADVISOR
+        </p>
+
+        <h3 class="card-title">이상협 (Sanghyup Lee)</h3>
+
+        <p class="card-text">
+          Computer Science and Economics · Class of 2027
+        </p>
+
+        <p class="card-link">
+          <a class="tag"
+             href="https://www.linkedin.com/in/shlee393/"
+             target="_blank"
+             rel="noopener">LinkedIn</a>
+        </p>
+
+      </div>
+
+    </div>
+
+
+    <!-- MEMBERS -->
+    <p class="group-label reveal">멤버</p>
+
+    <div class="team-grid">
+
+
+      <!-- MEMBER 1 -->
+      <div class="card reveal">
+
+        <div class="avatar">JM</div>
+
+        <p class="card-role card-role-placeholder">&nbsp;</p>
+
+        <h3 class="card-title">문예진 (Jinny Moon)</h3>
+
+        <p class="card-text">
+          Computer Science · Class of 2027
+        </p>
+
+        <p class="card-link">
+          <a class="tag"
+             href="https://www.linkedin.com/in/jinny-moon-41121a306/"
+             target="_blank"
+             rel="noopener">LinkedIn</a>
+        </p>
+
+      </div>
+
+
+      <!-- MEMBER 2 -->
+      <div class="card reveal">
+
+        <div class="avatar">IK</div>
+
+        <p class="card-role card-role-placeholder">&nbsp;</p>
+
+        <h3 class="card-title">김희서 (Irene Kim)</h3>
+
+        <p class="card-text">
+          Computer Science and Economics · Class of 2029
+        </p>
+
+        <p class="card-link">
+          <a class="tag"
+             href="https://www.linkedin.com/in/irrenekim/"
+             target="_blank"
+             rel="noopener">LinkedIn</a>
+        </p>
+
+      </div>
+
+
+      <!-- MEMBER 3 -->
+      <div class="card reveal">
+
+        <div class="avatar">DK</div>
+
+        <p class="card-role card-role-placeholder">&nbsp;</p>
+
+        <h3 class="card-title">김다은 (Dana Kim)</h3>
+
+        <p class="card-text">
+          Biology · Class of 2027
+        </p>
+
+        <p class="card-link">
+          <a class="tag"
+             href="https://www.linkedin.com/in/daeun-kim-688171317/"
+             target="_blank"
+             rel="noopener">LinkedIn</a>
+        </p>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer class="footer">
+
+  <div class="footer-grid">
+
+    <div>
+
+      <div class="footer-logo">
+        <img class="logo-seal" src="bu-seal.png" alt="Boston University">
+        <img class="logo-mark" src="logo-white.svg" alt="LIKELION US">
+      </div>
+
+      <p>
+        전공과 상관없이, 아이디어를 직접 만들어 보는<br>
+        보스턴대학교 멋쟁이사자처럼 챕터
+      </p>
+
+    </div>
+
+
+    <div>
+
+      <h4>SITEMAP</h4>
+
+      <a href="about.html">About</a>
+      <a href="team.html">Team</a>
+      <a href="activities.html">Activities</a>
+      <a href="projects.html">Projects</a>
+
+    </div>
+
+
+    <div>
+
+      <h4>CONTACT</h4>
+
+      <a href="https://instagram.com/likelion.bu">Instagram</a>
+      <a href="contact.html">Email</a>
+      <a href="https://us.likelion.net">LIKELION US</a>
+
+    </div>
+
+  </div>
+
+
+  <div class="footer-bottom">
+
+    <div>© 2026 LIKELION US · BOSTON UNIVERSITY CHAPTER</div>
+
+    <div>BUILD YOUR NEXT.</div>
+
+  </div>
+
+</footer>
+
+
+<button class="totop" aria-label="맨 위로">TOP ↑</button>
+
+<script src="main.js"></script>
+
+</body>
+</html>
+
