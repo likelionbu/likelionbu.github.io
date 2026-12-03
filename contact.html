@@ -6,6 +6,8 @@
 <title>Contact | BU LIKELION US</title>
 <link rel="icon" href="bu-seal.png">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
+<link rel="stylesheet" href="map.css">
 </head>
 <body>
 
@@ -73,6 +75,7 @@
     <div class="section-label mono reveal">LOCATION</div>
     <h3 class="section-title reveal">Boston University</h3>
     <p class="section-sub reveal">One Silber Way, Boston, MA 02215</p>
+    <div id="map" class="map reveal" role="region" aria-label="Boston University 위치 지도"></div>
   </div>
 </section>
 
@@ -107,5 +110,7 @@
 
 <button class="totop" aria-label="맨 위로">TOP ↑</button>
 <script src="main.js"></script>
+<script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+<script src="map.js"></script>
 </body>
 </html>
