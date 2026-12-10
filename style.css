@@ -1093,3 +1093,65 @@ section[aria-labelledby="values-title"] .card.dark {
     gap: 18px;
   }
 }
+
+/* TEAM : 학기 서브탭 */
+.term-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 4px 0 6px;
+}
+
+.term-tab {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: .04em;
+  background: var(--white);
+  color: var(--ink);
+  border: var(--bd) solid var(--ink);
+  box-shadow: var(--sh-sm);
+  padding: 8px 18px;
+  cursor: pointer;
+  transition: transform .12s, box-shadow .12s;
+}
+
+.term-tab:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: var(--sh);
+}
+
+.term-tab.active {
+  background: var(--ink);
+  color: var(--yellow);
+}
+
+.term-panel[hidden] {
+  display: none;
+}
+
+/* CONTACT : 카드 안에 버튼 여러 개 */
+.btn-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.btn-stack .btn {
+  text-align: center;
+  padding: 12px 16px;
+}
+
+/* FOOTER : SNS 아이콘 */
+.footer a.footer-sns {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer-icon {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}

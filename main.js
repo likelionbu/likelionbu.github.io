@@ -91,4 +91,20 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   });
 
+  /* 7. 학기 서브탭 (team.html) ---------------------------------------- */
+  document.querySelectorAll('.term-tabs').forEach(function (bar) {
+    var tabs = bar.querySelectorAll('.term-tab');
+    tabs.forEach(function (tab) {
+      tab.addEventListener('click', function () {
+        tabs.forEach(function (t) {
+          var on = t === tab;
+          t.classList.toggle('active', on);
+          t.setAttribute('aria-selected', on ? 'true' : 'false');
+          var panel = document.getElementById(t.dataset.term);
+          if (panel) panel.hidden = !on;
+        });
+      });
+    });
+  });
+
 });
