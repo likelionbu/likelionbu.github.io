@@ -709,13 +709,27 @@ section[aria-labelledby="values-title"] .card.dark {
 
 .acc-a {
   display: none;
-  padding: 0 24px 22px;
+  padding: 18px 24px 22px;
+  border-top: var(--bd) solid var(--ink);
+  border-left: 6px solid var(--yellow);
+  background: #FFFBF0;
   font-size: 15px;
   font-weight: 500;
+  line-height: 1.8;
 }
 
 .acc-item.open .acc-a {
   display: block;
+  animation: acc-open .22s ease-out;
+}
+
+@keyframes acc-open {
+  from { opacity: 0; transform: translateY(-6px); }
+  to { opacity: 1; transform: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .acc-item.open .acc-a { animation: none; }
 }
 
 /* TIMELINE */
@@ -1154,4 +1168,37 @@ section[aria-labelledby="values-title"] .card.dark {
   width: 18px;
   height: 18px;
   flex-shrink: 0;
+}
+
+/* HOME : 프로젝트 미리보기 카드 */
+.home-project {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+  padding: 0;
+  overflow: hidden;
+}
+
+.home-project-thumb {
+  aspect-ratio: 16 / 10;
+  border-bottom: var(--bd) solid var(--ink);
+  background: var(--yellow);
+  overflow: hidden;
+}
+
+.home-project-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+  display: block;
+}
+
+.home-project .card-label {
+  margin: 16px 20px 4px;
+}
+
+.home-project .card-title {
+  margin: 0 20px 18px;
+  font-size: 19px;
 }
