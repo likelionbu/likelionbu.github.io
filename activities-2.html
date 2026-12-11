@@ -1,0 +1,319 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Activities | BU LIKELION US</title>
+  <link rel="icon" href="bu-seal.png">
+  <link rel="stylesheet" href="style.css?v=7">
+  <style>
+    .semester-toggle {
+      list-style: none;
+      justify-content: space-between;
+      cursor: pointer;
+    }
+
+    .semester-toggle::-webkit-details-marker {
+      display: none;
+    }
+
+    .semester-toggle:focus-visible,
+    .activity-more:focus-visible {
+      outline: 3px solid var(--ink);
+      outline-offset: 4px;
+    }
+
+    .semester-arrow {
+      display: grid;
+      place-items: center;
+      flex: 0 0 44px;
+      height: 44px;
+    }
+
+    .semester-arrow::before {
+      content: "";
+      width: 9px;
+      height: 9px;
+      border-right: 2px solid currentColor;
+      border-bottom: 2px solid currentColor;
+      transform: translateY(-2px) rotate(45deg);
+    }
+
+    details[open] > .semester-toggle .semester-arrow::before {
+      transform: translateY(2px) rotate(225deg);
+    }
+
+    .semester-empty {
+      margin-bottom: 22px;
+    }
+
+    section[aria-labelledby="activities-title"] .grid > .card {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .activity-card-footer {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      gap: 8px;
+      margin-top: auto;
+      padding-top: 12px;
+    }
+
+    .activity-more {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      margin-left: auto;
+      padding: 4px 7px;
+      font-size: 13px;
+      font-weight: 700;
+      line-height: 1.3;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .activity-more:hover {
+      text-decoration: underline;
+    }
+
+    .activity-more svg {
+      width: 15px;
+      height: 15px;
+      flex: none;
+    }
+    /* Activity cards: the Instagram post photo shows first.
+       Hovering (or tabbing into the card) reveals the white description card. */
+    .card.has-photo {
+      position: relative;
+      aspect-ratio: 4 / 5;   /* same shape as an Instagram post, so the whole photo fits */
+      cursor: pointer;
+    }
+
+    .card-photo {
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: opacity .25s;
+    }
+
+    .card.has-photo:hover .card-photo,
+    .card.has-photo:focus-within .card-photo {
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    /* Phones and tablets have no hover: show the photo on top and the text below it */
+    @media (hover: none) {
+      .card.has-photo {
+        aspect-ratio: auto;
+      }
+
+      .card-photo {
+        position: static;
+        width: calc(100% + 48px);
+        height: auto;
+        aspect-ratio: 4 / 5;
+        margin: -24px -24px 18px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a class="nav-logo" href="index.html" aria-label="BU LIKELION US">
+      <img class="logo-seal" src="bu-seal.png" alt="Boston University">
+      <img class="logo-mark" src="logo-white.svg" alt="LIKELION US">
+    </a>
+    <button class="nav-toggle" aria-label="메뉴">MENU</button>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="team.html">Team</a>
+      <a href="activities.html">Activities</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" style="position: absolute">
+  <symbol id="instagram-icon" viewBox="0 0 24 24">
+    <rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/>
+    <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/>
+    <circle cx="17.5" cy="6.5" r="1" fill="currentColor"/>
+  </symbol>
+</svg>
+
+<section class="section" aria-labelledby="activities-title">
+  <div class="container">
+    <div class="section-label mono reveal">ACTIVITIES</div>
+    <h1 class="section-title reveal" id="activities-title">Activities</h1>
+    <p class="section-sub reveal">정기 모임 기록</p>
+
+    <details>
+      <summary class="cohort semester-toggle">
+        <h2 class="cohort-title">2027 Spring Semester</h2>
+        <span class="semester-arrow" aria-hidden="true"></span>
+      </summary>
+      <p class="muted semester-empty">아직 등록된 활동이 없습니다.</p>
+    </details>
+
+    <details open>
+      <summary class="cohort semester-toggle">
+        <h2 class="cohort-title">2026 Fall Semester</h2>
+        <span class="semester-arrow" aria-hidden="true"></span>
+      </summary>
+
+      <div class="grid grid-3">
+        <article class="card has-photo reveal">
+          <img class="card-photo" src="gm02-cover.jpg" alt="GM 02 인스타그램 게시물 표지">
+          <div class="card-label">GM 02 · <time datetime="2026-09-30">09.30</time></div>
+          <h3 class="card-title">GitHub와 바이브코딩</h3>
+          <p class="card-text">브랜치, 커밋, Pull Request로 협업하는 흐름을 배웠습니다. AI의 도움으로 자기소개 페이지를 만들고 GitHub Pages에 배포하는 실습을 했습니다.</p>
+          <div class="activity-card-footer">
+            <div>
+              <span class="tag">GitHub</span>
+              <span class="tag">웹 배포</span>
+            </div>
+            <a class="activity-more"
+              href="https://www.instagram.com/p/Dd8DvfMjpeJ/?img_index=2"
+              aria-label="GM 02 인스타그램에서 더보기">
+              <svg aria-hidden="true"><use href="#instagram-icon"></use></svg>
+              더보기
+            </a>
+          </div>
+        </article>
+
+        <article class="card has-photo reveal">
+          <img class="card-photo" src="gm03-cover.jpg" alt="GM 03 인스타그램 게시물 표지">
+          <div class="card-label">GM 03 · <time datetime="2026-10-07">10.07</time></div>
+          <h3 class="card-title">AI 똑똑하게 쓰기</h3>
+          <p class="card-text">LLM의 작동 원리와 프롬프트 작성법을 살펴보고, 같은 질문에 대한 AI 도구별 답변을 비교했습니다. 채용과 신용 심사 사례를 바탕으로 AI의 편향과 책임도 토론했습니다.</p>
+          <div class="activity-card-footer">
+            <div>
+              <span class="tag">생성형 AI</span>
+              <span class="tag">프롬프트</span>
+            </div>
+            <a class="activity-more"
+              href="https://www.instagram.com/p/Dex0dS8jv3-/?img_index=1"
+              aria-label="GM 03 인스타그램에서 더보기">
+              <svg aria-hidden="true"><use href="#instagram-icon"></use></svg>
+              더보기
+            </a>
+          </div>
+        </article>
+
+        <article class="card has-photo reveal">
+          <img class="card-photo" src="gm04-cover.jpg" alt="GM 04 인스타그램 게시물 표지">
+          <div class="card-label">GM 04 · <time datetime="2026-10-14">10.14</time></div>
+          <h3 class="card-title">자료형과 연산자, 그리고 속도</h3>
+          <p class="card-text">파이썬 자료형과 연산자를 퀴즈로 복습했습니다. 데이터 크기를 바꾸면서 리스트와 집합에서 값의 포함 여부를 확인하는 데 걸리는 시간을 직접 비교했습니다.</p>
+          <div class="activity-card-footer">
+            <div>
+              <span class="tag">Python</span>
+              <span class="tag">자료구조</span>
+            </div>
+            <a class="activity-more"
+              href="https://www.instagram.com/p/Dex000KDj4n/?img_index=1"
+              aria-label="GM 04 인스타그램에서 더보기">
+              <svg aria-hidden="true"><use href="#instagram-icon"></use></svg>
+              더보기
+            </a>
+          </div>
+        </article>
+
+        <article class="card has-photo reveal">
+          <img class="card-photo" src="gm05-cover.jpg" alt="GM 05 인스타그램 게시물 표지">
+          <div class="card-label">GM 05 · <time datetime="2026-10-28">10.28</time></div>
+          <h3 class="card-title">직무와 고객, 그리고 방법론</h3>
+          <p class="card-text">PM의 역할과 워터폴·애자일 방법론을 살펴봤습니다. 조별로 페르소나와 상황을 골라 고객 여정 지도(Journey Map)를 그리고, 단계별 행동과 감정에서 불편한 지점과 개선 기회를 찾았습니다.</p>
+          <div class="activity-card-footer">
+            <div>
+              <span class="tag">제품 기획</span>
+              <span class="tag">고객 여정 지도</span>
+            </div>
+            <a class="activity-more"
+              href="https://www.instagram.com/p/DgqXNjtHaqo/"
+              aria-label="GM 05 인스타그램에서 더보기">
+              <svg aria-hidden="true"><use href="#instagram-icon"></use></svg>
+              더보기
+            </a>
+          </div>
+        </article>
+
+        <article class="card has-photo reveal">
+          <img class="card-photo" src="gm06-07-cover.jpg" alt="GM 06 &amp; 07 인스타그램 게시물 표지">
+          <div class="card-label">GM 06 &amp; 07 · <time datetime="2026-11-18">11.18</time></div>
+          <h3 class="card-title">챕터 웹사이트 제작</h3>
+          <p class="card-text">웹사이트 제작 워크숍의 첫 모임에서 멤버별로 페이지를 맡았습니다. 공통 스타일에 맞춰 HTML을 작성하고, GitHub Pull Request로 작업을 공유하는 과정을 실습했습니다.</p>
+          <div class="activity-card-footer">
+            <div>
+              <span class="tag">웹 제작</span>
+              <span class="tag">GitHub 협업</span>
+            </div>
+            <a class="activity-more"
+              href="https://www.instagram.com/p/DgqXddgneBP/"
+              aria-label="GM 06 &amp; 07 인스타그램에서 더보기">
+              <svg aria-hidden="true"><use href="#instagram-icon"></use></svg>
+              더보기
+            </a>
+          </div>
+        </article>
+      </div>
+    </details>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="footer-grid">
+    <div>
+      <div class="footer-logo">
+        <img class="logo-seal" src="bu-seal.png" alt="Boston University">
+        <img class="logo-mark" src="logo-white.svg" alt="LIKELION US">
+      </div>
+      <p>전공과 상관없이, 아이디어를 직접 만들어 보는<br>보스턴대학교 멋쟁이사자처럼 챕터</p>
+    </div>
+    <div>
+      <h4>SITEMAP</h4>
+      <a href="about.html">About</a>
+      <a href="team.html">Team</a>
+      <a href="activities.html">Activities</a>
+      <a href="projects.html">Projects</a>
+    </div>
+    <div>
+      <h4>CONTACT</h4>
+      <a class="footer-sns" href="https://instagram.com/likelion.bu" target="_blank" rel="noopener"><svg class="footer-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1.3" fill="currentColor"/></svg>Instagram</a>
+      <a class="footer-sns" href="https://www.linkedin.com/company/likelionbu" target="_blank" rel="noopener"><svg class="footer-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><rect x="7" y="10" width="2" height="7" fill="currentColor"/><circle cx="8" cy="7.3" r="1.2" fill="currentColor"/><path d="M11 10h2v1c.5-.8 1.4-1.2 2.4-1.2 2 0 2.6 1.3 2.6 3V17h-2v-3.6c0-.9-.3-1.5-1.2-1.5-1 0-1.8.7-1.8 1.7V17h-2z" fill="currentColor"/></svg>LinkedIn</a>
+      <a class="footer-sns" href="contact.html"><svg class="footer-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3.5 7l8.5 6 8.5-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>Email</a>
+      <a class="footer-sns" href="https://us.likelion.net" target="_blank" rel="noopener"><svg class="footer-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z" fill="none" stroke="currentColor" stroke-width="2"/></svg>LIKELION US</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div>© 2026 LIKELION US · BOSTON UNIVERSITY CHAPTER</div>
+    <div>BUILD YOUR NEXT.</div>
+  </div>
+</footer>
+
+<button class="totop" aria-label="맨 위로">TOP ↑</button>
+<script src="main.js"></script>
+<script>
+/* Clicking an activity card opens its Instagram post */
+document.querySelectorAll('.card.has-photo').forEach(function (card) {
+  var link = card.querySelector('.activity-more');
+  if (!link) return;
+  card.addEventListener('click', function (e) {
+    if (e.target.closest('a')) return;
+    window.open(link.href, '_blank', 'noopener');
+  });
+});
+</script>
+</body>
+</html>
